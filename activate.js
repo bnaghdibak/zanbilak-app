@@ -3,7 +3,7 @@
    This is a distribution barrier, not a DRM system or encryption of business localStorage. */
 (()=>{
  'use strict';
- const VERSION='1.02',PAYLOAD='app-102.enc',aad=new TextEncoder().encode('Zanbilak release '+VERSION);
+ const VERSION='1.03',PAYLOAD='app-103.enc',aad=new TextEncoder().encode('Zanbilak release '+VERSION);
  const $=id=>document.getElementById(id),form=$('activation-form'),status=$('activation-status'),error=$('activation-error'),field=$('activation-key'),submit=$('activate-submit'),pick=$('activation-pick'),file=$('activation-file');
  const dbName='zanbilak.release.activation.v1',slot='activation-key',scope=new URL('./',location.href).pathname;
  let bytes=null,busy=false;
